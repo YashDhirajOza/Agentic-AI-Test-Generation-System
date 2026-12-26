@@ -1,3 +1,5 @@
+# AI unit test generator for Python
+
 <p align="center"><img src="docs/banner.svg" alt="You write the function. Four agents draft the tests." width="100%"></p>
 
 Nobody loves the blank test file. This tool fills it with a first draft, so you start by editing instead of staring.
@@ -62,4 +64,4 @@ The key is optional. Set `GEMINI_API_KEY` in `.env`, or pass `--api-key`.
 
 **Next up:** automatic imports, real coverage, and real mutation testing.
 
-Apache 2.0 licensed. Made by [Yash Oza](https://github.com/YashDhirajOza). See also its sibling, the [code review agent](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System).
+Apache 2.0 licensed. Made by [Yash Oza](https://yash-oza.vercel.app). [More projects](https://yash-oza.vercel.app/projects/). See also its sibling, the [code review agent](https://github.com/YashDhirajOza/Agentic-AI-Code-Review-System).
